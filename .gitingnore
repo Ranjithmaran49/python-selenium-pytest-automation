@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# PyCharm IDE files
+.idea/
+
+# Logs
+*.log
+
+# Reports (if you want to ignore them, else remove this line)
+reports/
